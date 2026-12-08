@@ -71,6 +71,7 @@ jobs:
           if-no-files-found: error
 
   release:
+    timeout-minutes: 10
     if: github.event_name == 'release' || (github.event_name == 'push' && github.ref == 'refs/heads/release/publish-0.0.25')
     needs: build
     runs-on: ubuntu-latest
@@ -101,6 +102,7 @@ jobs:
           fi
 
   publish-core:
+    timeout-minutes: 10
     if: (github.event_name == 'release' && !github.event.release.prerelease || github.event_name == 'push' && github.ref == 'refs/heads/release/publish-0.0.25') && github.repository == 'decryptus/acme-http-connector'
     needs: [build, release]
     runs-on: ubuntu-latest
@@ -118,8 +120,10 @@ jobs:
         uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # v1.14.3
         with:
           packages-dir: dist/core/
+          skip-existing: true
 
   publish-adapter:
+    timeout-minutes: 10
     if: (github.event_name == 'release' && !github.event.release.prerelease || github.event_name == 'push' && github.ref == 'refs/heads/release/publish-0.0.25') && github.repository == 'decryptus/acme-http-connector'
     needs: publish-core
     runs-on: ubuntu-latest
