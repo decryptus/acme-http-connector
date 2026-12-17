@@ -158,7 +158,7 @@ man_pages = [
 #  dir menu entry, description, category)
 texinfo_documents = [
     (master_doc, 'certbot-httpreq', u'ACME HTTP Connector Documentation',
-     author, 'certbot-httpreq', 'One line description of project.',
+     author, 'certbot-httpreq', 'Connect Certbot and Dehydrated to your HTTP APIs for HTTP-01 challenges and certificate deployment.',
      'Miscellaneous'),
 ]
 
