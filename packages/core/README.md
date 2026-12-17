@@ -144,12 +144,11 @@ for allowed methods, environment variables and payload formats.
 - **Protected transport by default.** TLS verification is enabled and requests have
   a 30-second socket timeout. Use HTTPS for remote deployment: it sends the private key.
 
+HTTP redirects are refused for publish, cleanup and deployment. Configure the final
+API URL directly; redirects do not trigger another request or count as success.
+
 ## Project
 
 [Report an issue](https://github.com/decryptus/acme-http-connector/issues) · [Release history](https://github.com/decryptus/acme-http-connector/releases) · [Roadmap](https://github.com/decryptus/acme-http-connector/blob/master/ROADMAP.md)
 
 Copyright © 2019–2026 Adrien Delle Cave. Licensed under **GPL-3.0-or-later**.
-
-
-HTTP redirects are refused for publish, cleanup and deployment. Configure the final
-API URL directly; redirects do not trigger another request or count as success.
