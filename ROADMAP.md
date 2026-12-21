@@ -36,20 +36,15 @@ Status: released and published on PyPI (tag `v0.0.23`).
 - Use unittest with explicit collection checks and a Certbot-free core suite.
 - Rebuild HTML documentation during publication and validate both PyPI descriptions.
 
-## Later — one integration at a time
+## 0.0.24 adapter / 0.2.1 core — hardening
 
-- Evaluate acme.sh and Lego adapters against their actual extension interfaces.
-- Add DNS-01 only if a concrete use case requires it.
+Status: released and published on PyPI (tag `v0.0.24`).
 
-The Certbot adapter and the core’s Dehydrated hook support HTTP-01. No new ACME protocol implementation, server,
-dashboard or orchestration service is planned here.
+- Reject HTTP redirects in every connector phase; require the final API URL.
 
+## 0.0.25 adapter / 0.2.2 core — Sonicprobe maintenance
 
-## Released hardening — core 0.2.1 / adapter 0.0.24
-
-- [x] Reject HTTP redirects in every connector phase; require the final API URL.
-
-## Sonicprobe maintenance — core 0.2.2 / adapter 0.0.25
+Status: released and published on PyPI (tag `v0.0.25`).
 
 - Require Sonicprobe 0.3.66 in both distributions.
 - Require Certbot/ACME 5.x; validate 5.0 and the latest available 5.x.
@@ -60,3 +55,11 @@ dashboard or orchestration service is planned here.
 - CI passed all 52 unit tests on the supported Certbot lanes, the 29-test standalone
   core suite, real Pebble client scenarios, distributions and strict documentation.
 - This maintenance release does not deploy or renew any production certificate.
+
+## Later — one integration at a time
+
+- Evaluate acme.sh and Lego adapters against their actual extension interfaces.
+- Add DNS-01 only if a concrete use case requires it.
+
+The Certbot adapter and the core’s Dehydrated hook support HTTP-01. No new ACME protocol implementation, server,
+dashboard or orchestration service is planned here.

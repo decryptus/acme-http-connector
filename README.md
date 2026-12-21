@@ -157,6 +157,9 @@ values are parsed as numbers; verification accepts true/false, yes/no, on/off,
 Use HTTPS for remote APIs, particularly deployment: the payload contains the
 private key. Protect the YAML file if it contains authentication headers.
 
+HTTP redirects are refused for publish, cleanup and deployment. Configure the final
+API URL directly; redirects do not trigger another request or count as success.
+
 ## Renewal
 
 ```sh
@@ -175,14 +178,9 @@ fields are retained. Python 2 and old Certbot interfaces are retired. Unset
 HTTP timeouts now default to 30 seconds; cleanup honors its own settings;
 invalid HTTP methods raise an error. See [CHANGELOG](https://github.com/decryptus/acme-http-connector/blob/master/CHANGELOG).
 
-
-Copyright © 2019–2026 Adrien Delle Cave. GPL-3.0-or-later.
-
-
-HTTP redirects are refused for publish, cleanup and deployment. Configure the final
-API URL directly; redirects do not trigger another request or count as success.
-
 ## Documentation
 
 - **Users:** installation, configuration, operation and API usage in this README and the user guide.
 - **Contributors:** [architecture, tests and development](https://github.com/decryptus/acme-http-connector/blob/master/CONTRIBUTING.md).
+
+Copyright © 2019–2026 Adrien Delle Cave. GPL-3.0-or-later.
