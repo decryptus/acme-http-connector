@@ -56,6 +56,13 @@ Status: released and published on PyPI (tag `v0.0.25`).
   core suite, real Pebble client scenarios, distributions and strict documentation.
 - This maintenance release does not deploy or renew any production certificate.
 
+## Unreleased — `master`
+
+Status: merged on `master`, not published (PyPI still serves core 0.2.2 and adapter 0.0.25).
+
+- Require Sonicprobe 0.3.68 in the core (`packages/core/pyproject.toml`) and the
+  adapter requirements (#48); published releases keep their documented 0.3.66 floor.
+
 ## Later — one integration at a time
 
 - Evaluate acme.sh and Lego adapters against their actual extension interfaces.
