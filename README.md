@@ -16,7 +16,7 @@ this connector does not run an ACME server or HTTP challenge server.
 
 ## Installation
 
-Python 3.10+ and Certbot 5.x are the supported target range. CI checks Certbot
+Python 3.11+ and Certbot 5.x are the supported target range. CI checks Certbot
 5.0 and the latest available 5.x. Install the plugin in the **same Python
 environment** as Certbot; a separate pip environment does not extend a snap.
 
