@@ -3,7 +3,7 @@
 **Publish HTTP-01 challenges and deploy your Certbot certificates through an HTTP API.**
 
 [![PyPI](https://img.shields.io/pypi/v/certbot-httpreq.svg)](https://pypi.org/project/certbot-httpreq/)
-[![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://pypi.org/project/certbot-httpreq/)
+[![Python](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://pypi.org/project/certbot-httpreq/)
 [![License](https://img.shields.io/badge/license-GPL--3.0--or--later-blue.svg)](https://github.com/decryptus/acme-http-connector/blob/master/LICENSE)
 
 [Documentation](https://github.com/decryptus/acme-http-connector#configuration) · [Source code](https://github.com/decryptus/acme-http-connector) · [Issues](https://github.com/decryptus/acme-http-connector/issues) · [Independent core](https://pypi.org/project/acme-http-connector/)
@@ -23,7 +23,7 @@ and configuration options are preserved for existing Certbot installations.
 
 ## Installation
 
-Requires **Python 3.10+** and **Certbot 5.x**. Install in the same Python
+Requires **Python 3.11+** and **Certbot 5.x**. Install in the same Python
 environment as Certbot; a separate pip environment does not extend a snap installation.
 
 ```bash

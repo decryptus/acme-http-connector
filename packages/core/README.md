@@ -3,7 +3,7 @@
 **Publish ACME challenges and deploy certificates through your HTTP APIs.**
 
 [![PyPI](https://img.shields.io/pypi/v/acme-http-connector.svg)](https://pypi.org/project/acme-http-connector/)
-[![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://pypi.org/project/acme-http-connector/)
+[![Python](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://pypi.org/project/acme-http-connector/)
 [![License](https://img.shields.io/badge/license-GPL--3.0--or--later-blue.svg)](https://github.com/decryptus/acme-http-connector/blob/master/LICENSE)
 
 [Documentation](https://github.com/decryptus/acme-http-connector#configuration) · [Source code](https://github.com/decryptus/acme-http-connector) · [Issues](https://github.com/decryptus/acme-http-connector/issues) · [Certbot adapter](https://pypi.org/project/certbot-httpreq/)
@@ -26,7 +26,7 @@ the challenge to the certificate authority.
 
 ## Installation
 
-Requires **Python 3.10 or newer**. Core **0.2.2** requires Sonicprobe **0.3.66** or newer;
+Requires **Python 3.11 or newer**. Core **0.2.2** requires Sonicprobe **0.3.66** or newer;
 it remains independent of Certbot.
 
 ```bash
